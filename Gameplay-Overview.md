@@ -46,7 +46,7 @@ Kills the player on contact, resulting in a game over or retry.
 ### goal: 
 Objective tile. Interacting with it (pressing 'E') advances to the next level or wins the game.
 
-###interactible: 
+### interactible: 
 Special platforms that can change their state or affect other platforms (identified by linkedID) when interacted with. 
 Examples:
 Change self to none (disappear).
