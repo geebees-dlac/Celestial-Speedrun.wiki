@@ -23,6 +23,8 @@ Step 1 (alternative)
 
 ### Step 4: Run
 
+
+# Common Issues
 theres always an issue on font loading for mac that i never got around on so what you do is go to your terminal and run this
 "cd /Users/"your_user_name"/Desktop/Celestial-Speedrun/build/bin"
 and then this "./main"
