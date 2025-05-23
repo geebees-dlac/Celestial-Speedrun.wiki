@@ -13,11 +13,10 @@ Now if your a terminal git enjoyer like me you can always clone the repo the coo
 > mkdir build
 > cd build
 
-### Step 1 (alternative)
+Step 1 (alternative)
 > download the release (god knows if it happens, but you can copy the src and assets one by one if i dont release one)
 
-### Step 2:
-Configure with Cmake
+### Step 2: Configure with Cmake
 > once the repo loads in your vscode with your proper requirements set, a popup will automatically load asking you for the handler for your cmake files or compiler idk but you click what you need
 
 ### Step 3: Compile
