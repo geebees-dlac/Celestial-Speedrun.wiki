@@ -71,4 +71,4 @@ Defines the crucial phys::bodyType enum, which dictates the behavior and interac
 
 A collection of Robert Penner's easing functions (linear, exponential, cubic, quadratic, sine) for smooth interpolations. (i added the link to him where i based the skeleton for this project, well whats left with todays update is a fragment of the past)
 Used for animations like moving platform movement (sineEaseInOut) and vanishing platform alpha changes.
-Comments in the file itself indicate "this has gone kaput and i will not be using this until further notice". However, main.cpp does use these functions for moving platforms and vanishing platform alpha.
+main.cpp use these functions for moving platforms and vanishing platform alpha.
