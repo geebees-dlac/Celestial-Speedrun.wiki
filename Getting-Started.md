@@ -2,7 +2,7 @@
 
 You need Cmake, Sfml Version 2.6.1 is what I mainly code in but geebee-dlac(gian) has his own plans for 3.0.1 so this wiki might be edited later, a compiler mingw, clang, g++ whatever rocks your boat. 
 
-# 2. Building the Game (General CMake Steps)
+# Building the Game (General CMake Steps)
 
 Now if your a terminal git enjoyer like me you can always clone the repo the cool way, by running to your terminal and type these lines 
 
